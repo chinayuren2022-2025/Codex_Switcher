@@ -1,0 +1,13 @@
+model = "gpt-oss:20b-codex"
+model_provider = "ollama"
+model_reasoning_effort = "xhigh"
+personality = "pragmatic"
+approvals_reviewer = "user"
+
+[windows]
+sandbox = "elevated"
+
+[model_providers.ollama]
+name = "ollama"
+base_url = "http://localhost:11434/v1"
+env_key = "OLLAMA_API_KEY"

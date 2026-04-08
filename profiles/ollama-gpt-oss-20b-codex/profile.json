@@ -1,0 +1,9 @@
+{
+  "name": "ollama-gpt-oss-20b-codex",
+  "description": "Local Ollama profile using gpt-oss:20b-codex",
+  "capture_auth_on_leave": false,
+  "clear_auth_on_activate": false,
+  "env": {
+    "OLLAMA_API_KEY": "ollama"
+  }
+}

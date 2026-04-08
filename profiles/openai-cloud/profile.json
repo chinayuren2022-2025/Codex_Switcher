@@ -1,0 +1,7 @@
+{
+  "name": "openai-cloud",
+  "description": "OpenAI cloud profile without bundled auth.json",
+  "capture_auth_on_leave": true,
+  "clear_auth_on_activate": false,
+  "env": {}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "my-external-profile",
+  "description": "External Codex profile directory",
+  "source_dir": "D:\\codex-profiles\\my-external-profile",
+  "capture_auth_on_leave": false,
+  "clear_auth_on_activate": false,
+  "env": {
+    "OLLAMA_API_KEY": "ollama"
+  }
+}

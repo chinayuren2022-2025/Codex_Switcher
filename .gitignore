@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+*.log
+*.tmp
+*.bak
+
+.vscode/
+.idea/
+
+profiles/**/auth.json
+profiles/**/history.jsonl
+profiles/**/state.json
